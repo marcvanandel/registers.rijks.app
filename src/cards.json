@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Register van registers",
+    "description": "Een overzicht van alle registers van de Nederlandse overheid.",
+    "url": "",
+    "disabled": true
+  },
+  {
+    "title": "Uit betrouwbare bron",
+    "description": "Een handreiking over registers, wat deze moeten kunnen en hoe je deze zou kunnen realiseren.",
+    "url": "https://uitbetrouwbarebron.rijks.app/",
+    "disabled": false
+  }
+]
